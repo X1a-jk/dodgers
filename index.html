@@ -2411,6 +2411,14 @@
                         <span class="nav-icon">⚾</span> 转会中心
                     </a>
                 </div>
+
+                <div class="nav-group">
+                    <div class="nav-group-title">游戏</div>
+                    <a class="nav-item" href="game/" target="_blank" rel="noopener">
+                        <span class="nav-icon">🎮</span> 像素球场
+                        <span style="font-size:.62rem;opacity:.6;margin-left:4px">M1 打击练习</span>
+                    </a>
+                </div>
             </nav>
             <div class="sidebar-footer">LA Dodgers · 2026<br><span style="opacity:.65;font-size:.68rem">Ctrl+K 快速搜索</span></div>
         </aside>
@@ -3309,7 +3317,7 @@
                                     "path": "seasons/2025/players/index.html"
                         }
             ],
-            "generatedAt": "2026-11-15T09:26:08.357846"
+            "generatedAt": "2026-11-22T10:12:33.355223"
 };
 
         let currentPage = 'dashboard';
@@ -7042,6 +7050,7 @@
 
         // Initialize
         $$('.nav-item').forEach(el => {
+            if (!el.dataset.page) return; // 外部链接（如像素球场）走默认跳转
             el.addEventListener('click', e => {
                 e.preventDefault();
                 setPage(el.dataset.page);

@@ -1,6 +1,6 @@
 // 冒烟：applyOctoberTheme 窗口逻辑（11/15 关、10/20 开、11/5 开、10/1 开）
 const fs = require('fs');
-const html = fs.readFileSync('D:/baseball/index.html', 'utf8');
+const html = fs.readFileSync('D:/baseball/index.html', 'utf8').replace(/\r\n/g, '\n'); // 文件局部 CRLF，归一化后再锚点切片
 const i = html.indexOf('async function applyOctoberTheme');
 const j = html.indexOf('/* 主题失败不影响功能 */ }\n        }', i) + '/* 主题失败不影响功能 */ }\n        }'.length;
 const fn = html.slice(i, j);

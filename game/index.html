@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>像素大联盟 · 打击练习 M1</title>
+<style>
+  body { background:#070b16; display:flex; flex-direction:column; align-items:center; justify-content:center;
+         min-height:100vh; margin:0; font-family:"Microsoft YaHei", monospace; color:#9fb2c8; }
+  /* 960p 呈现：backing 1920×1080 缩到 960×540 显示（缩小渲染更锐利） */
+  canvas { width:min(96vw, 1200px); aspect-ratio:16/9; image-rendering:auto;
+           border:2px solid #1c2a44; border-radius:6px; background:#000;
+           box-shadow:0 0 40px rgba(30,60,120,.35); }
+  #hint { margin-top:12px; font-size:14px; letter-spacing:1px; color:#5f7a99; }
+  #hint b { color:#e8a33d; }
+  #egobar { margin-top:10px; font-size:13px; color:#7f95ad; display:flex; gap:10px; align-items:center; }
+  #egobar input[type=range] { width:220px; accent-color:#e8a33d; }
+  #egov { color:#e8a33d; font-weight:bold; min-width:2em; }
+  .hbtn { background:#12203a; color:#9fb2c8; border:1px solid #26436b; border-radius:4px;
+          padding:3px 10px; font-size:12px; cursor:pointer; font-family:inherit; }
+  .hbtn:hover { border-color:#e8a33d; color:#ffd24d; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1920" height="1080"></canvas>
+<div id="egobar">
+  <label for="ego">投手强度 Ego</label>
+  <input id="ego" type="range" min="1" max="99" value="50">
+  <span id="egov">50</span>
+  <button id="handP" class="hbtn">投手：右投</button>
+  <button id="handB" class="hbtn">打者：右打</button>
+  <button id="camBtn" class="hbtn">视角：俯视</button>
+</div>
+<div id="hint"><b>←→↑↓</b> 移动打击点 · <b>空格</b> 按住蓄力 / 松开挥棒 · <b>B</b> 按住摆触击 / 松开触球 · <b>F3</b> 调试面板 · <b>R</b> 清空数据</div>
+<script src="src/audio.js"></script>
+<script src="src/engine.js"></script>
+<script src="src/pitch.js"></script>
+<script src="src/batting.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
