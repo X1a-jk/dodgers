@@ -89,8 +89,34 @@ POS_CN = {
 }
 
 
+# 非球队来源/尾点兼容
+_TEAM_ALIAS = {
+    'the 60-day injured list': '60 天伤病名单',
+    'the 15-day injured list': '15 天伤病名单',
+    'the 10-day injured list': '10 天伤病名单',
+    'the 7-day injured list': '7 天伤病名单',
+}
+
+
 def _t(name):
-    return TEAM_CN.get(name, name)
+    n = (name or '').rstrip('.')  # 官方描述常带尾点（'Los Angeles Dodgers.'），不剥掉会查不到中文名
+    if n in _TEAM_ALIAS:
+        return _TEAM_ALIAS[n]
+    return TEAM_CN.get(n, n)
+
+
+def _cn_players(s):
+    """多人对价 'Bobby Miller and C Francisco Espinoza' → 'Bobby Miller、捕手 Francisco Espinoza'。"""
+    import re
+    parts = []
+    for seg in (s or '').split(' and '):
+        seg = seg.strip().rstrip('.')
+        m = re.match(r'^([A-Z0-9]{1,3}) (.+)$', seg)
+        if m and m.group(1) in POS_CN:
+            parts.append('%s %s' % (_pos_abbr(m.group(1)), m.group(2)))
+        else:
+            parts.append(seg)
+    return '、'.join(parts)
 
 
 def _pos_abbr(tok):
@@ -98,9 +124,10 @@ def _pos_abbr(tok):
 
 
 def parse_pos(desc):
-    """从描述开头提取位置缩写，如 'LHP Kris Bubic elected...' -> ('LHP', 'Kris Bubic')"""
+    """从描述开头提取位置缩写，如 'LHP Kris Bubic elected...' -> ('LHP', 'Kris Bubic')。
+    注意 1B/2B/3B 带数字，字符类必须含 0-9。"""
     import re
-    m = re.match(r'^([A-Z]{1,3})\s+([A-Z][a-zA-Z\'\-]+(?: [A-Z][a-zA-Z\'\-]+)+)', desc or '')
+    m = re.match(r"^([A-Z0-9]{1,3})\s+([A-Z][a-zA-Z'\-]+(?: [A-Z][a-zA-Z'\-]+)+)", desc or '')
     if m and m.group(1) in POS_CN:
         return m.group(1), m.group(2)
     return None, None
@@ -110,35 +137,45 @@ def cn_desc(desc):
     """把官方英文操作描述改写为中文；不认识的格式原样返回。"""
     import re
     d = desc or ''
-    m = re.match(r"^(.*?) signed free agent ([A-Z]{1,3}) ([^ ]+(?: [^ ]+)*?) to a (?:minor|major) league contract", d)
+    # 位置 token 均用 [A-Z0-9]{1,3}：1B/2B/3B 带数字，[A-Z] 会漏导致整条英文原文输出
+    m = re.match(r"^(.*?) signed free agent ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?) to a (?:minor|major) league contract", d)
     if m:
         lvl = '小联盟' if 'minor' in d else '大联盟'
         return '%s以%s合约签下%s %s' % (_t(m.group(1)), lvl, _pos_abbr(m.group(2)), m.group(3))
-    m = re.match(r"^([A-Z]{1,3}) ([^ ]+(?: [^ ]+)*?) (?:elected|declared) free agency", d)
+    m = re.match(r"^(.*?) signed free agent ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?)\.?$", d)
+    if m:  # 全联盟流水常见简式：无合约级别后缀
+        return '%s签下%s %s' % (_t(m.group(1)), _pos_abbr(m.group(2)), m.group(3).rstrip('.'))
+    m = re.match(r"^([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?) (?:elected|declared) free agency", d)
     if m:
         return '%s %s 选择成为自由球员，可与任何球队签约' % (_pos_abbr(m.group(1)), m.group(2))
-    m = re.match(r"^(.*?) traded ([A-Z]{1,3}) ([^ ]+(?: [^ ]+)*?) to (.*?) for (?:cash considerations|cash)", d)
+    m = re.match(r"^(.*?) traded ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?) to (.*?) for (?:cash considerations|cash)", d)
     if m:
         return '%s将%s %s交易至%s，换取现金' % (_t(m.group(1)), _pos_abbr(m.group(2)), m.group(3), _t(m.group(4)))
-    m = re.match(r"^(.*?) traded ([A-Z]{1,3}) ([^ ]+(?: [^ ]+)*?) to (.*?) for ([A-Z]{1,3}) ([^ ]+(?: [^ ]+)*?)$", d)
+    m = re.match(r"^(.*?) traded ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?) to (.*?) for ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?)$", d)
     if m:
-        return '%s将%s %s交易至%s，换回%s %s' % (_t(m.group(1)), _pos_abbr(m.group(2)), m.group(3), _t(m.group(4)), _pos_abbr(m.group(5)), m.group(6).rstrip('.'))
-    m = re.match(r"^(.*?) designated ([A-Z]{1,3}) ([^ ]+(?: [^ ]+)*?) for assignment", d)
+        return '%s将%s %s交易至%s，换回%s' % (_t(m.group(1)), _pos_abbr(m.group(2)), m.group(3), _t(m.group(4)), _cn_players(m.group(5) + ' ' + m.group(6)))
+    m = re.match(r"^(.*?) designated ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?) for assignment", d)
     if m:
         return '%s指定让渡%s %s（7 天内可交易、下放或释出）' % (_t(m.group(1)), _pos_abbr(m.group(2)), m.group(3))
-    m = re.match(r"^(.*?) released ([A-Z]{1,3}) ([^ ]+(?: [^ ]+)*?)$", d)
+    m = re.match(r"^(.*?) released ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?)$", d)
     if m:
         return '%s释出%s %s' % (_t(m.group(1)), _pos_abbr(m.group(2)), m.group(3))
-    m = re.match(r"^(.*?) selected the contract of ([A-Z]{1,3}) ([^ ]+(?: [^ ]+)*?) from (.*?)$", d)
+    m = re.match(r"^(.*?) selected the contract of ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?) from (.*?)$", d)
     if m:
         return '%s从%s调入%s %s，进入 40 人名单' % (_t(m.group(1)), _t(m.group(4)), _pos_abbr(m.group(2)), m.group(3))
-    m = re.match(r"^(.*?) sent ([A-Z]{1,3}) ([^ ]+(?: [^ ]+)*?) outright to (.*?)$", d)
+    m = re.match(r"^(.*?) sent ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?) outright to (.*?)$", d)
     if m:
         return '%s将%s %s直接下放至%s（不占 40 人名额）' % (_t(m.group(1)), _pos_abbr(m.group(2)), m.group(3), _t(m.group(4)))
-    m = re.match(r"^(.*?) (?:activated|recalled) ([A-Z]{1,3}) ([^ ]+(?: [^ ]+)*?) (?:from|of) (.*?)$", d)
+    m = re.match(r"^(.*?) claimed ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?) off waivers from (.*?)$", d)
+    if m:
+        return '%s从%s认领%s %s（waivers 认领）' % (_t(m.group(1)), _t(m.group(4)), _pos_abbr(m.group(2)), m.group(3))
+    m = re.match(r"^(.*?) (?:activated|recalled) ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?) (?:from|of) (.*?)$", d)
     if m:
         return '%s从%s激活/上调%s %s' % (_t(m.group(1)), _t(m.group(4)), _pos_abbr(m.group(2)), m.group(3))
-    m = re.match(r"^(.*?) (?:optioned|assigned) ([A-Z]{1,3}) ([^ ]+(?: [^ ]+)*?) to (.*?)$", d)
+    m = re.match(r"^(.*?) activated ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?)\.?$", d)
+    if m:  # 无来源后缀的简式激活（如伤病名单批量激活）
+        return '%s激活%s %s' % (_t(m.group(1)), _pos_abbr(m.group(2)), m.group(3).rstrip('.'))
+    m = re.match(r"^(.*?) (?:optioned|assigned) ([A-Z0-9]{1,3}) ([^ ]+(?: [^ ]+)*?) to (.*?)$", d)
     if m:
         return '%s将%s %s下放至%s' % (_t(m.group(1)), _pos_abbr(m.group(2)), m.group(3), _t(m.group(4)))
     return d
@@ -326,13 +363,24 @@ def main():
         return card
 
     declared = [m for m in moves if m['type'] == 'declared_fa']
-    fa = {'pending': [], 'reSigned': []}
+    fa = {'pending': [], 'reSigned': [], 'signedElsewhere': []}
+    # 交叉核对全联盟签约流：宣布 FA 后与其他队签约的球员不能继续挂在「待签约」
+    # （道奇自家流水不会记录别队签约，v1 曾因此把已签大都会的 Skubal 显示为待签约）
+    lg_signings = {}
+    for s in league:
+        for nm in (s.get('name') or '').split(' / '):
+            lg_signings.setdefault(nm.strip(), s)
     for m in declared:
         later = [x for x in moves if x['personId'] == m['personId']
                  and x['type'] in ('signed_mlb', 'signed_milb', 'extension')
                  and (x['date'] or '') >= (m['date'] or '')]
         if later:
             fa['reSigned'].append(dict(_fa_card(m), note=later[0]['cn'] or later[0]['desc']))
+            continue
+        away = lg_signings.get(m['name'])
+        if away and (away.get('date') or '') >= (m['date'] or ''):
+            note = away.get('cn') or away.get('desc') or ''
+            fa['signedElsewhere'].append(dict(_fa_card(m), note='%s · %s' % (note, away.get('date') or '')))
         else:
             fa['pending'].append(_fa_card(m))
     fa['declaredCount'] = len(declared)

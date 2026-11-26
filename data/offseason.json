@@ -1,11 +1,39 @@
 {
- "generatedAt": "2026-11-24T00:09:53",
+ "generatedAt": "2026-11-27T00:03:19",
  "window": {
   "start": "2026-10-28",
-  "end": "2026-11-24"
+  "end": "2026-11-27"
  },
  "dodgers": {
   "moves": [
+   {
+    "id": 951192,
+    "name": "Eric Wagaman",
+    "personId": 676572,
+    "date": "2026-11-25",
+    "type": "signed_milb",
+    "typeCn": "小联盟签约",
+    "desc": "Los Angeles Dodgers signed free agent 1B Eric Wagaman to a minor league contract.",
+    "cn": "道奇以小联盟合约签下一垒手 Eric Wagaman",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Los Angeles Dodgers"
+   },
+   {
+    "id": 951190,
+    "name": "Tink Hence",
+    "personId": 693311,
+    "date": "2026-11-25",
+    "type": "signed_milb",
+    "typeCn": "小联盟签约",
+    "desc": "Los Angeles Dodgers signed free agent RHP Tink Hence to a minor league contract.",
+    "cn": "道奇以小联盟合约签下右投 Tink Hence",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Los Angeles Dodgers"
+   },
    {
     "id": 950847,
     "name": "Jake Cousins",
@@ -21,18 +49,32 @@
     "toTeam": "Los Angeles Dodgers"
    },
    {
-    "id": 950798,
+    "id": 950948,
     "name": "Royce Lewis",
     "personId": 668904,
+    "date": "2026-11-20",
+    "type": "other",
+    "typeCn": "其他",
+    "desc": "Los Angeles Dodgers activated 1B Royce Lewis.",
+    "cn": "道奇激活一垒手 Royce Lewis",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Los Angeles Dodgers"
+   },
+   {
+    "id": 950798,
+    "name": "Francisco Espinoza",
+    "personId": 821689,
     "date": "2026-11-20",
     "type": "trade",
     "typeCn": "交易",
     "desc": "Minnesota Twins traded 1B Royce Lewis to Los Angeles Dodgers for RHP Bobby Miller and C Francisco Espinoza.",
-    "cn": "Minnesota Twins traded 1B Royce Lewis to Los Angeles Dodgers for RHP Bobby Miller and C Francisco Espinoza.",
+    "cn": "双城将一垒手 Royce Lewis交易至道奇，换回右投 Bobby Miller、捕手 Francisco Espinoza",
     "pos": null,
     "posCn": null,
-    "fromTeam": "Minnesota Twins",
-    "toTeam": "Los Angeles Dodgers"
+    "fromTeam": "Los Angeles Dodgers",
+    "toTeam": "Minnesota Twins"
    },
    {
     "id": 950684,
@@ -42,25 +84,11 @@
     "type": "other",
     "typeCn": "其他",
     "desc": "Toronto Blue Jays claimed SS Christian Cairo off waivers from Los Angeles Dodgers.",
-    "cn": "Toronto Blue Jays claimed SS Christian Cairo off waivers from Los Angeles Dodgers.",
+    "cn": "蓝鸟从道奇认领游击手 Christian Cairo（waivers 认领）",
     "pos": null,
     "posCn": null,
     "fromTeam": "Los Angeles Dodgers",
     "toTeam": "Toronto Blue Jays"
-   },
-   {
-    "id": 950467,
-    "name": "Christian Cairo",
-    "personId": 686551,
-    "date": "2026-11-17",
-    "type": "dfa",
-    "typeCn": "指定让渡",
-    "desc": "Los Angeles Dodgers designated SS Christian Cairo for assignment.",
-    "cn": "道奇指定让渡游击手 Christian Cairo（7 天内可交易、下放或释出）",
-    "pos": null,
-    "posCn": null,
-    "fromTeam": null,
-    "toTeam": "Los Angeles Dodgers"
    },
    {
     "id": 950468,
@@ -77,6 +105,34 @@
     "toTeam": "Los Angeles Dodgers"
    },
    {
+    "id": 950467,
+    "name": "Christian Cairo",
+    "personId": 686551,
+    "date": "2026-11-17",
+    "type": "dfa",
+    "typeCn": "指定让渡",
+    "desc": "Los Angeles Dodgers designated SS Christian Cairo for assignment.",
+    "cn": "道奇指定让渡游击手 Christian Cairo（7 天内可交易、下放或释出）",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Los Angeles Dodgers"
+   },
+   {
+    "id": 950472,
+    "name": "Luke Fox",
+    "personId": 803183,
+    "date": "2026-11-17",
+    "type": "selected",
+    "typeCn": "40人名单保护",
+    "desc": "Los Angeles Dodgers selected the contract of LHP Luke Fox from Tulsa Drillers.",
+    "cn": "道奇从Tulsa Drillers调入左投 Luke Fox，进入 40 人名单",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": "Tulsa Drillers",
+    "toTeam": "Los Angeles Dodgers"
+   },
+   {
     "id": 950471,
     "name": "Adam Serwinowski",
     "personId": 703445,
@@ -84,7 +140,7 @@
     "type": "selected",
     "typeCn": "40人名单保护",
     "desc": "Los Angeles Dodgers selected the contract of LHP Adam Serwinowski from Tulsa Drillers.",
-    "cn": "道奇从Tulsa Drillers.调入左投 Adam Serwinowski，进入 40 人名单",
+    "cn": "道奇从Tulsa Drillers调入左投 Adam Serwinowski，进入 40 人名单",
     "pos": null,
     "posCn": null,
     "fromTeam": "Tulsa Drillers",
@@ -98,21 +154,7 @@
     "type": "selected",
     "typeCn": "40人名单保护",
     "desc": "Los Angeles Dodgers selected the contract of RHP Christian Zazueta from Tulsa Drillers.",
-    "cn": "道奇从Tulsa Drillers.调入右投 Christian Zazueta，进入 40 人名单",
-    "pos": null,
-    "posCn": null,
-    "fromTeam": "Tulsa Drillers",
-    "toTeam": "Los Angeles Dodgers"
-   },
-   {
-    "id": 950472,
-    "name": "Luke Fox",
-    "personId": 803183,
-    "date": "2026-11-17",
-    "type": "selected",
-    "typeCn": "40人名单保护",
-    "desc": "Los Angeles Dodgers selected the contract of LHP Luke Fox from Tulsa Drillers.",
-    "cn": "道奇从Tulsa Drillers.调入左投 Luke Fox，进入 40 人名单",
+    "cn": "道奇从Tulsa Drillers调入右投 Christian Zazueta，进入 40 人名单",
     "pos": null,
     "posCn": null,
     "fromTeam": "Tulsa Drillers",
@@ -126,7 +168,7 @@
     "type": "selected",
     "typeCn": "40人名单保护",
     "desc": "Los Angeles Dodgers selected the contract of LHP Jackson Ferris from Oklahoma City Comets.",
-    "cn": "道奇从Oklahoma City Comets.调入左投 Jackson Ferris，进入 40 人名单",
+    "cn": "道奇从Oklahoma City Comets调入左投 Jackson Ferris，进入 40 人名单",
     "pos": null,
     "posCn": null,
     "fromTeam": "Oklahoma City Comets",
@@ -168,7 +210,7 @@
     "type": "other",
     "typeCn": "其他",
     "desc": "Los Angeles Dodgers claimed SS Christian Cairo off waivers from New York Mets.",
-    "cn": "Los Angeles Dodgers claimed SS Christian Cairo off waivers from New York Mets.",
+    "cn": "道奇从大都会认领游击手 Christian Cairo（waivers 认领）",
     "pos": null,
     "posCn": null,
     "fromTeam": "New York Mets",
@@ -189,6 +231,20 @@
     "toTeam": "Los Angeles Dodgers"
    },
    {
+    "id": 947839,
+    "name": "Gavin Stone",
+    "personId": 694813,
+    "date": "2026-11-02",
+    "type": "other",
+    "typeCn": "其他",
+    "desc": "Los Angeles Dodgers activated RHP Gavin Stone from the 60-day injured list.",
+    "cn": "道奇从60 天伤病名单激活/上调右投 Gavin Stone",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Los Angeles Dodgers"
+   },
+   {
     "id": 947838,
     "name": "Will Klein",
     "personId": 694361,
@@ -196,21 +252,7 @@
     "type": "other",
     "typeCn": "其他",
     "desc": "Los Angeles Dodgers activated RHP Will Klein from the 60-day injured list.",
-    "cn": "道奇从the 60-day injured list.激活/上调右投 Will Klein",
-    "pos": null,
-    "posCn": null,
-    "fromTeam": null,
-    "toTeam": "Los Angeles Dodgers"
-   },
-   {
-    "id": 947836,
-    "name": "Ben Casparius",
-    "personId": 676508,
-    "date": "2026-11-02",
-    "type": "other",
-    "typeCn": "其他",
-    "desc": "Los Angeles Dodgers activated RHP Ben Casparius from the 60-day injured list.",
-    "cn": "道奇从the 60-day injured list.激活/上调右投 Ben Casparius",
+    "cn": "道奇从60 天伤病名单激活/上调右投 Will Klein",
     "pos": null,
     "posCn": null,
     "fromTeam": null,
@@ -224,51 +266,23 @@
     "type": "other",
     "typeCn": "其他",
     "desc": "Los Angeles Dodgers activated RHP Jake Cousins from the 60-day injured list.",
-    "cn": "道奇从the 60-day injured list.激活/上调右投 Jake Cousins",
+    "cn": "道奇从60 天伤病名单激活/上调右投 Jake Cousins",
     "pos": null,
     "posCn": null,
     "fromTeam": null,
     "toTeam": "Los Angeles Dodgers"
    },
    {
-    "id": 947839,
-    "name": "Gavin Stone",
-    "personId": 694813,
+    "id": 947836,
+    "name": "Ben Casparius",
+    "personId": 676508,
     "date": "2026-11-02",
     "type": "other",
     "typeCn": "其他",
-    "desc": "Los Angeles Dodgers activated RHP Gavin Stone from the 60-day injured list.",
-    "cn": "道奇从the 60-day injured list.激活/上调右投 Gavin Stone",
+    "desc": "Los Angeles Dodgers activated RHP Ben Casparius from the 60-day injured list.",
+    "cn": "道奇从60 天伤病名单激活/上调右投 Ben Casparius",
     "pos": null,
     "posCn": null,
-    "fromTeam": null,
-    "toTeam": "Los Angeles Dodgers"
-   },
-   {
-    "id": 947321,
-    "name": "Blake Treinen",
-    "personId": 595014,
-    "date": "2026-10-29",
-    "type": "declared_fa",
-    "typeCn": "宣布自由球员",
-    "desc": "RHP Blake Treinen elected free agency.",
-    "cn": "右投 Blake Treinen 选择成为自由球员，可与任何球队签约",
-    "pos": "RHP",
-    "posCn": "右投",
-    "fromTeam": null,
-    "toTeam": "Los Angeles Dodgers"
-   },
-   {
-    "id": 947325,
-    "name": "Alex Vesia",
-    "personId": 681911,
-    "date": "2026-10-29",
-    "type": "declared_fa",
-    "typeCn": "宣布自由球员",
-    "desc": "LHP Alex Vesia elected free agency.",
-    "cn": "左投 Alex Vesia 选择成为自由球员，可与任何球队签约",
-    "pos": "LHP",
-    "posCn": "左投",
     "fromTeam": null,
     "toTeam": "Los Angeles Dodgers"
    },
@@ -315,20 +329,6 @@
     "toTeam": "Los Angeles Dodgers"
    },
    {
-    "id": 947298,
-    "name": "Brusdar Graterol",
-    "personId": 660813,
-    "date": "2026-10-29",
-    "type": "declared_fa",
-    "typeCn": "宣布自由球员",
-    "desc": "RHP Brusdar Graterol elected free agency.",
-    "cn": "右投 Brusdar Graterol 选择成为自由球员，可与任何球队签约",
-    "pos": "RHP",
-    "posCn": "右投",
-    "fromTeam": null,
-    "toTeam": "Los Angeles Dodgers"
-   },
-   {
     "id": 947419,
     "name": "Kris Bubic",
     "personId": 663460,
@@ -337,6 +337,34 @@
     "typeCn": "宣布自由球员",
     "desc": "LHP Kris Bubic elected free agency.",
     "cn": "左投 Kris Bubic 选择成为自由球员，可与任何球队签约",
+    "pos": "LHP",
+    "posCn": "左投",
+    "fromTeam": null,
+    "toTeam": "Los Angeles Dodgers"
+   },
+   {
+    "id": 947321,
+    "name": "Blake Treinen",
+    "personId": 595014,
+    "date": "2026-10-29",
+    "type": "declared_fa",
+    "typeCn": "宣布自由球员",
+    "desc": "RHP Blake Treinen elected free agency.",
+    "cn": "右投 Blake Treinen 选择成为自由球员，可与任何球队签约",
+    "pos": "RHP",
+    "posCn": "右投",
+    "fromTeam": null,
+    "toTeam": "Los Angeles Dodgers"
+   },
+   {
+    "id": 947325,
+    "name": "Alex Vesia",
+    "personId": 681911,
+    "date": "2026-10-29",
+    "type": "declared_fa",
+    "typeCn": "宣布自由球员",
+    "desc": "LHP Alex Vesia elected free agency.",
+    "cn": "左投 Alex Vesia 选择成为自由球员，可与任何球队签约",
     "pos": "LHP",
     "posCn": "左投",
     "fromTeam": null,
@@ -367,6 +395,20 @@
     "cn": "左投 Eric Lauer 选择成为自由球员，可与任何球队签约",
     "pos": "LHP",
     "posCn": "左投",
+    "fromTeam": null,
+    "toTeam": "Los Angeles Dodgers"
+   },
+   {
+    "id": 947298,
+    "name": "Brusdar Graterol",
+    "personId": 660813,
+    "date": "2026-10-29",
+    "type": "declared_fa",
+    "typeCn": "宣布自由球员",
+    "desc": "RHP Brusdar Graterol elected free agency.",
+    "cn": "右投 Brusdar Graterol 选择成为自由球员，可与任何球队签约",
+    "pos": "RHP",
+    "posCn": "右投",
     "fromTeam": null,
     "toTeam": "Los Angeles Dodgers"
    },
@@ -429,33 +471,218 @@
     "Will Smith",
     "Yoshinobu Yamamoto"
    ],
-   "added": [
-    "Adam Serwinowski",
-    "Christian Zazueta",
-    "Jackson Ferris",
-    "Luke Fox",
-    "Royce Lewis"
-   ],
-   "removed": [
-    "Bobby Miller",
-    "Christian Cairo",
-    "Jake Cousins"
-   ]
+   "added": [],
+   "removed": []
   }
  },
  "league": {
   "signings": [
    {
-    "id": 950770,
-    "name": "Chase Lee",
-    "date": "2026-11-20",
-    "kind": "trade",
-    "desc": "Toronto Blue Jays traded RHP Chase Lee to Colorado Rockies for cash.",
-    "cn": "蓝鸟将右投 Chase Lee交易至洛矶，换取现金",
+    "id": 951223,
+    "name": "A.J. Puk",
+    "date": "2026-11-26",
+    "kind": "signing",
+    "desc": "Washington Nationals signed free agent LHP A.J. Puk.",
+    "cn": "国民签下左投 A.J. Puk",
     "pos": null,
     "posCn": null,
-    "fromTeam": "Toronto Blue Jays",
-    "toTeam": "Colorado Rockies",
+    "fromTeam": null,
+    "toTeam": "Washington Nationals",
+    "exDodger": false
+   },
+   {
+    "id": 951121,
+    "name": "Kris Bubic",
+    "date": "2026-11-25",
+    "kind": "signing",
+    "desc": "Cleveland Guardians signed free agent LHP Kris Bubic.",
+    "cn": "守护者签下左投 Kris Bubic",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Cleveland Guardians",
+    "exDodger": true
+   },
+   {
+    "id": 951113,
+    "name": "Paul Goldschmidt",
+    "date": "2026-11-25",
+    "kind": "signing",
+    "desc": "New York Mets signed free agent 1B Paul Goldschmidt.",
+    "cn": "大都会签下一垒手 Paul Goldschmidt",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "New York Mets",
+    "exDodger": false
+   },
+   {
+    "id": 951128,
+    "name": "Tarik Skubal",
+    "date": "2026-11-25",
+    "kind": "signing",
+    "desc": "New York Mets signed free agent LHP Tarik Skubal.",
+    "cn": "大都会签下左投 Tarik Skubal",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "New York Mets",
+    "exDodger": true
+   },
+   {
+    "id": 951126,
+    "name": "Trevor Rogers",
+    "date": "2026-11-25",
+    "kind": "signing",
+    "desc": "Chicago Cubs signed free agent LHP Trevor Rogers.",
+    "cn": "小熊签下左投 Trevor Rogers",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Chicago Cubs",
+    "exDodger": false
+   },
+   {
+    "id": 951127,
+    "name": "Teruaki Sato",
+    "date": "2026-11-25",
+    "kind": "signing",
+    "desc": "Chicago Cubs signed free agent 3B Teruaki Sato.",
+    "cn": "小熊签下三垒手 Teruaki Sato",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Chicago Cubs",
+    "exDodger": false
+   },
+   {
+    "id": 951124,
+    "name": "Tyler Stephenson",
+    "date": "2026-11-25",
+    "kind": "signing",
+    "desc": "Cincinnati Reds signed free agent C Tyler Stephenson.",
+    "cn": "红人签下捕手 Tyler Stephenson",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Cincinnati Reds",
+    "exDodger": false
+   },
+   {
+    "id": 951125,
+    "name": "Jonathan Loáisiga",
+    "date": "2026-11-25",
+    "kind": "signing",
+    "desc": "New York Yankees signed free agent RHP Jonathan Loáisiga.",
+    "cn": "洋基签下右投 Jonathan Loáisiga",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "New York Yankees",
+    "exDodger": false
+   },
+   {
+    "id": 951122,
+    "name": "Antonio Senzatela",
+    "date": "2026-11-25",
+    "kind": "signing",
+    "desc": "Milwaukee Brewers signed free agent RHP Antonio Senzatela.",
+    "cn": "酿酒人签下右投 Antonio Senzatela",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Milwaukee Brewers",
+    "exDodger": false
+   },
+   {
+    "id": 951129,
+    "name": "Darwinzon Hernández",
+    "date": "2026-11-25",
+    "kind": "signing",
+    "desc": "New York Mets signed free agent LHP Darwinzon Hernández.",
+    "cn": "大都会签下左投 Darwinzon Hernández",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "New York Mets",
+    "exDodger": false
+   },
+   {
+    "id": 950958,
+    "name": "Brent Suter",
+    "date": "2026-11-24",
+    "kind": "signing",
+    "desc": "New York Yankees signed free agent LHP Brent Suter.",
+    "cn": "洋基签下左投 Brent Suter",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "New York Yankees",
+    "exDodger": false
+   },
+   {
+    "id": 950957,
+    "name": "Tim Hill",
+    "date": "2026-11-24",
+    "kind": "signing",
+    "desc": "New York Yankees signed free agent LHP Tim Hill.",
+    "cn": "洋基签下左投 Tim Hill",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "New York Yankees",
+    "exDodger": false
+   },
+   {
+    "id": 950970,
+    "name": "Freddy Peralta",
+    "date": "2026-11-24",
+    "kind": "signing",
+    "desc": "Baltimore Orioles signed free agent RHP Freddy Peralta.",
+    "cn": "金莺签下右投 Freddy Peralta",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Baltimore Orioles",
+    "exDodger": false
+   },
+   {
+    "id": 950954,
+    "name": "Caleb Thielbar",
+    "date": "2026-11-23",
+    "kind": "signing",
+    "desc": "Kansas City Royals signed free agent LHP Caleb Thielbar.",
+    "cn": "皇家签下左投 Caleb Thielbar",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Kansas City Royals",
+    "exDodger": false
+   },
+   {
+    "id": 950779,
+    "name": "Christian Coppola / Jordan Leasure",
+    "date": "2026-11-20",
+    "kind": "trade",
+    "desc": "Chicago White Sox traded RHP Jordan Leasure to Philadelphia Phillies for RHP Christian Coppola.",
+    "cn": "白袜将右投 Jordan Leasure交易至费城人，换回右投 Christian Coppola",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": "Philadelphia Phillies",
+    "toTeam": "Chicago White Sox",
+    "exDodger": false
+   },
+   {
+    "id": 950791,
+    "name": "Cole Stokes / Christian Koss",
+    "date": "2026-11-20",
+    "kind": "trade",
+    "desc": "San Francisco Giants traded SS Christian Koss to Tampa Bay Rays for RHP Cole Stokes.",
+    "cn": "巨人将游击手 Christian Koss交易至光芒，换回右投 Cole Stokes",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": "Tampa Bay Rays",
+    "toTeam": "San Francisco Giants",
     "exDodger": false
    },
    {
@@ -472,32 +699,6 @@
     "exDodger": false
    },
    {
-    "id": 950791,
-    "name": "Christian Koss / Cole Stokes",
-    "date": "2026-11-20",
-    "kind": "trade",
-    "desc": "San Francisco Giants traded SS Christian Koss to Tampa Bay Rays for RHP Cole Stokes.",
-    "cn": "巨人将游击手 Christian Koss交易至光芒，换回右投 Cole Stokes",
-    "pos": null,
-    "posCn": null,
-    "fromTeam": "San Francisco Giants",
-    "toTeam": "Tampa Bay Rays",
-    "exDodger": false
-   },
-   {
-    "id": 950779,
-    "name": "Jordan Leasure / Christian Coppola",
-    "date": "2026-11-20",
-    "kind": "trade",
-    "desc": "Chicago White Sox traded RHP Jordan Leasure to Philadelphia Phillies for RHP Christian Coppola.",
-    "cn": "白袜将右投 Jordan Leasure交易至费城人，换回右投 Christian Coppola",
-    "pos": null,
-    "posCn": null,
-    "fromTeam": "Chicago White Sox",
-    "toTeam": "Philadelphia Phillies",
-    "exDodger": false
-   },
-   {
     "id": 950817,
     "name": "Braxton Roxby",
     "date": "2026-11-20",
@@ -511,29 +712,29 @@
     "exDodger": false
    },
    {
+    "id": 950770,
+    "name": "Chase Lee",
+    "date": "2026-11-20",
+    "kind": "trade",
+    "desc": "Toronto Blue Jays traded RHP Chase Lee to Colorado Rockies for cash.",
+    "cn": "蓝鸟将右投 Chase Lee交易至洛矶，换取现金",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": "Toronto Blue Jays",
+    "toTeam": "Colorado Rockies",
+    "exDodger": false
+   },
+   {
     "id": 950733,
     "name": "Davis Martin / Sean Sullivan / Douglas Veliz / Luis Castillo",
     "date": "2026-11-19",
     "kind": "trade",
     "desc": "Chicago White Sox traded RHP Luis Castillo and RHP Davis Martin to Colorado Rockies for LHP Sean Sullivan and C Douglas Veliz.",
-    "cn": "白袜将右投 Luis Castillo and RHP Davis Martin交易至洛矶，换回左投 Sean Sullivan and C Douglas Veliz",
+    "cn": "白袜将右投 Luis Castillo and RHP Davis Martin交易至洛矶，换回左投 Sean Sullivan、捕手 Douglas Veliz",
     "pos": null,
     "posCn": null,
     "fromTeam": "Chicago White Sox",
     "toTeam": "Colorado Rockies",
-    "exDodger": false
-   },
-   {
-    "id": 950613,
-    "name": "Sonny Gray",
-    "date": "2026-11-18",
-    "kind": "signing",
-    "desc": "Minnesota Twins signed free agent RHP Sonny Gray.",
-    "cn": "Minnesota Twins signed free agent RHP Sonny Gray.",
-    "pos": null,
-    "posCn": null,
-    "fromTeam": null,
-    "toTeam": "Minnesota Twins",
     "exDodger": false
    },
    {
@@ -542,11 +743,50 @@
     "date": "2026-11-18",
     "kind": "signing",
     "desc": "Chicago White Sox signed free agent RHP Dustin May.",
-    "cn": "Chicago White Sox signed free agent RHP Dustin May.",
+    "cn": "白袜签下右投 Dustin May",
     "pos": null,
     "posCn": null,
     "fromTeam": null,
     "toTeam": "Chicago White Sox",
+    "exDodger": false
+   },
+   {
+    "id": 950613,
+    "name": "Sonny Gray",
+    "date": "2026-11-18",
+    "kind": "signing",
+    "desc": "Minnesota Twins signed free agent RHP Sonny Gray.",
+    "cn": "双城签下右投 Sonny Gray",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": null,
+    "toTeam": "Minnesota Twins",
+    "exDodger": false
+   },
+   {
+    "id": 950609,
+    "name": "Jace Jung",
+    "date": "2026-11-18",
+    "kind": "trade",
+    "desc": "Detroit Tigers traded 3B Jace Jung to Los Angeles Angels for cash.",
+    "cn": "老虎将三垒手 Jace Jung交易至天使，换取现金",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": "Detroit Tigers",
+    "toTeam": "Los Angeles Angels",
+    "exDodger": false
+   },
+   {
+    "id": 950608,
+    "name": "Bryce Miller / Maikel Garcia / L.P. Langevin / James McArthur / José A. Ferrer / Logan Evans",
+    "date": "2026-11-18",
+    "kind": "trade",
+    "desc": "Seattle Mariners traded RHP Bryce Miller, RHP Logan Evans and LHP José A. Ferrer to Kansas City Royals for 3B Maikel Garcia, RHP L.P. Langevin and RHP James McArthur.",
+    "cn": "水手将右投 Bryce Miller, RHP Logan Evans and LHP José A. Ferrer交易至皇家，换回三垒手 Maikel Garcia, RHP L.P. Langevin、右投 James McArthur",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": "Seattle Mariners",
+    "toTeam": "Kansas City Royals",
     "exDodger": false
    },
    {
@@ -563,38 +803,12 @@
     "exDodger": false
    },
    {
-    "id": 950608,
-    "name": "Maikel Garcia / L.P. Langevin / James McArthur / José A. Ferrer / Logan Evans / Bryce Miller",
-    "date": "2026-11-18",
-    "kind": "trade",
-    "desc": "Seattle Mariners traded RHP Bryce Miller, RHP Logan Evans and LHP José A. Ferrer to Kansas City Royals for 3B Maikel Garcia, RHP L.P. Langevin and RHP James McArthur.",
-    "cn": "Seattle Mariners traded RHP Bryce Miller, RHP Logan Evans and LHP José A. Ferrer to Kansas City Royals for 3B Maikel Garcia, RHP L.P. Langevin and RHP James McArthur.",
-    "pos": null,
-    "posCn": null,
-    "fromTeam": "Kansas City Royals",
-    "toTeam": "Seattle Mariners",
-    "exDodger": false
-   },
-   {
-    "id": 950609,
-    "name": "Jace Jung",
-    "date": "2026-11-18",
-    "kind": "trade",
-    "desc": "Detroit Tigers traded 3B Jace Jung to Los Angeles Angels for cash.",
-    "cn": "Detroit Tigers traded 3B Jace Jung to Los Angeles Angels for cash.",
-    "pos": null,
-    "posCn": null,
-    "fromTeam": "Detroit Tigers",
-    "toTeam": "Los Angeles Angels",
-    "exDodger": false
-   },
-   {
     "id": 950346,
     "name": "Jake Bauers",
     "date": "2026-11-17",
     "kind": "signing",
     "desc": "Boston Red Sox signed free agent 1B Jake Bauers.",
-    "cn": "Boston Red Sox signed free agent 1B Jake Bauers.",
+    "cn": "红袜签下一垒手 Jake Bauers",
     "pos": null,
     "posCn": null,
     "fromTeam": null,
@@ -607,7 +821,7 @@
     "date": "2026-11-17",
     "kind": "signing",
     "desc": "Minnesota Twins signed free agent C Ryan Jeffers.",
-    "cn": "Minnesota Twins signed free agent C Ryan Jeffers.",
+    "cn": "双城签下捕手 Ryan Jeffers",
     "pos": null,
     "posCn": null,
     "fromTeam": null,
@@ -620,7 +834,7 @@
     "date": "2026-11-17",
     "kind": "signing",
     "desc": "New York Yankees signed free agent RHP David Bednar.",
-    "cn": "New York Yankees signed free agent RHP David Bednar.",
+    "cn": "洋基签下右投 David Bednar",
     "pos": null,
     "posCn": null,
     "fromTeam": null,
@@ -633,7 +847,7 @@
     "date": "2026-11-17",
     "kind": "signing",
     "desc": "Detroit Tigers signed free agent RHP Emilio Pagán.",
-    "cn": "Detroit Tigers signed free agent RHP Emilio Pagán.",
+    "cn": "老虎签下右投 Emilio Pagán",
     "pos": null,
     "posCn": null,
     "fromTeam": null,
@@ -685,7 +899,7 @@
     "date": "2026-11-15",
     "kind": "trade",
     "desc": "San Francisco Giants traded RHP Ryan Walker to Milwaukee Brewers for RHP Blake Holub and RHP Gavin Perry.",
-    "cn": "巨人将右投 Ryan Walker交易至酿酒人，换回右投 Blake Holub and RHP Gavin Perry",
+    "cn": "巨人将右投 Ryan Walker交易至酿酒人，换回右投 Blake Holub、右投 Gavin Perry",
     "pos": null,
     "posCn": null,
     "fromTeam": "Milwaukee Brewers",
@@ -711,7 +925,7 @@
     "date": "2026-11-12",
     "kind": "signing",
     "desc": "Atlanta Braves signed free agent RHP Evan Phillips.",
-    "cn": "Atlanta Braves signed free agent RHP Evan Phillips.",
+    "cn": "勇士签下右投 Evan Phillips",
     "pos": null,
     "posCn": null,
     "fromTeam": null,
@@ -724,7 +938,7 @@
     "date": "2026-11-11",
     "kind": "signing",
     "desc": "San Diego Padres signed free agent RHP Ryan Weiss.",
-    "cn": "San Diego Padres signed free agent RHP Ryan Weiss.",
+    "cn": "教士签下右投 Ryan Weiss",
     "pos": null,
     "posCn": null,
     "fromTeam": null,
@@ -763,7 +977,7 @@
     "date": "2026-11-02",
     "kind": "signing",
     "desc": "Detroit Tigers signed free agent RHP Jacob Waguespack.",
-    "cn": "Detroit Tigers signed free agent RHP Jacob Waguespack.",
+    "cn": "老虎签下右投 Jacob Waguespack",
     "pos": null,
     "posCn": null,
     "fromTeam": null,
@@ -789,24 +1003,11 @@
     "date": "2026-11-01",
     "kind": "trade",
     "desc": "San Francisco Giants traded 2B Nate Furman to Washington Nationals for LHP Tony Neubeck.",
-    "cn": "San Francisco Giants traded 2B Nate Furman to Washington Nationals for LHP Tony Neubeck.",
+    "cn": "巨人将二垒手 Nate Furman交易至国民，换回左投 Tony Neubeck",
     "pos": null,
     "posCn": null,
     "fromTeam": "San Francisco Giants",
     "toTeam": "Washington Nationals",
-    "exDodger": false
-   },
-   {
-    "id": 947273,
-    "name": "Jareth Rayo / Nate Eaton",
-    "date": "2026-10-29",
-    "kind": "trade",
-    "desc": "Athletics traded RHP Jareth Rayo to Boston Red Sox for LF Nate Eaton.",
-    "cn": "运动家将右投 Jareth Rayo交易至红袜，换回左外野手 Nate Eaton",
-    "pos": null,
-    "posCn": null,
-    "fromTeam": "Athletics",
-    "toTeam": "Boston Red Sox",
     "exDodger": false
    },
    {
@@ -821,6 +1022,19 @@
     "fromTeam": "Boston Red Sox",
     "toTeam": "Detroit Tigers",
     "exDodger": false
+   },
+   {
+    "id": 947273,
+    "name": "Jareth Rayo / Nate Eaton",
+    "date": "2026-10-29",
+    "kind": "trade",
+    "desc": "Athletics traded RHP Jareth Rayo to Boston Red Sox for LF Nate Eaton.",
+    "cn": "运动家将右投 Jareth Rayo交易至红袜，换回左外野手 Nate Eaton",
+    "pos": null,
+    "posCn": null,
+    "fromTeam": "Athletics",
+    "toTeam": "Boston Red Sox",
+    "exDodger": false
    }
   ]
  },
@@ -830,6 +1044,12 @@
     "name": "Jake Cousins",
     "date": "2026-11-20",
     "posCn": null
+   },
+   {
+    "name": "Miguel Rojas",
+    "date": "2026-10-29",
+    "posCn": "二垒手",
+    "stats": "打击率 .267 · 4 轰 · 23 打点 · 1 盗垒"
    },
    {
     "name": "Blake Treinen",
@@ -844,35 +1064,6 @@
     "stats": "72 场 · ERA 2.64 · 74 K"
    },
    {
-    "name": "Tarik Skubal",
-    "date": "2026-10-29",
-    "posCn": "投手",
-    "stats": "10 场 · ERA 2.61 · 70 K"
-   },
-   {
-    "name": "Miguel Rojas",
-    "date": "2026-10-29",
-    "posCn": "二垒手",
-    "stats": "打击率 .267 · 4 轰 · 23 打点 · 1 盗垒"
-   },
-   {
-    "name": "Evan Phillips",
-    "date": "2026-10-29",
-    "posCn": "投手",
-    "stats": "31 场 · ERA 3.46 · 33 K"
-   },
-   {
-    "name": "Brusdar Graterol",
-    "date": "2026-10-29",
-    "posCn": null
-   },
-   {
-    "name": "Kris Bubic",
-    "date": "2026-10-29",
-    "posCn": "投手",
-    "stats": "5 场 · ERA 0.00 · 5 K"
-   },
-   {
     "name": "Enrique Hernández",
     "date": "2026-10-29",
     "posCn": "三垒手",
@@ -883,9 +1074,37 @@
     "date": "2026-10-29",
     "posCn": "投手",
     "stats": "14 场 · ERA 4.50 · 46 K"
+   },
+   {
+    "name": "Brusdar Graterol",
+    "date": "2026-10-29",
+    "posCn": null
    }
   ],
   "reSigned": [],
+  "signedElsewhere": [
+   {
+    "name": "Tarik Skubal",
+    "date": "2026-10-29",
+    "posCn": "投手",
+    "stats": "10 场 · ERA 2.61 · 70 K",
+    "note": "大都会签下左投 Tarik Skubal · 2026-11-25"
+   },
+   {
+    "name": "Evan Phillips",
+    "date": "2026-10-29",
+    "posCn": "投手",
+    "stats": "31 场 · ERA 3.46 · 33 K",
+    "note": "勇士签下右投 Evan Phillips · 2026-11-12"
+   },
+   {
+    "name": "Kris Bubic",
+    "date": "2026-10-29",
+    "posCn": "投手",
+    "stats": "5 场 · ERA 0.00 · 5 K",
+    "note": "守护者签下左投 Kris Bubic · 2026-11-25"
+   }
+  ],
   "declaredCount": 10
  }
 }

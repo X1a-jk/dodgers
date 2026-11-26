@@ -4900,7 +4900,7 @@
                     <div class="dashboard-section-title">🏟️ 冬市总览 <span class="gh-tag">统计窗口：${windowTxt} · 数据更新于 ${gen}</span></div>
                     <div class="dashboard-grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));">
                         ${card(signedCnt, '新签约 / 续约', '#22c55e', '大联盟 ' + cnt('signed_mlb') + ' · 小联盟 ' + cnt('signed_milb'))}
-                        ${card(fa.declaredCount != null ? fa.declaredCount : cnt('declared_fa'), '合同到期成为自由球员', '#ff9800', '其中回流 ' + fa.reSigned.length + ' 人')}
+                        ${card(fa.declaredCount != null ? fa.declaredCount : cnt('declared_fa'), '合同到期成为自由球员', '#ff9800', '回流 ' + fa.reSigned.length + ' · 签约他队 ' + (fa.signedElsewhere || []).length + ' 人')}
                         ${card(tradeCnt, '交易', '#60a5fa', '送出与换回均计入')}
                         ${card((r40.count || 0) + ' / 40', '40 人名单占用', '#4fc3f7', '剩余名额 ' + (40 - (r40.count || 0)))}
                         ${card(items.length, '流言 / 传闻在追', '#fbbf24', '官宣后自动坐实')}
@@ -4959,6 +4959,16 @@
                                         <div class="os-desc">${p.stats || '2026 赛季未代表道奇出场'} · ${osCnDate(p.date)} 成为自由球员</div>
                                     </div>
                                 </div>`).join('') : '<p class="dc-stats">暂无待签约的自由球员</p>'}
+                        </div>
+                        <div class="dashboard-card">
+                            <h3 style="margin-bottom:10px;color:#60a5fa;">🚀 已签约他队（${(fa.signedElsewhere || []).length} 人）</h3>
+                            ${(fa.signedElsewhere || []).length ? fa.signedElsewhere.map(p => `
+                                <div class="os-row">
+                                    <div class="os-main">
+                                        <div class="os-name">${p.name}${p.posCn ? ` <span style="font-size:0.75rem;color:var(--text-muted);font-weight:400;">${p.posCn}</span>` : ''}</div>
+                                        <div class="os-desc">${p.note || ''}</div>
+                                    </div>
+                                </div>`).join('') : '<p class="dc-stats">暂无。宣布自由球员后与其他球队签约的球员会移入此列。</p>'}
                         </div>
                         <div class="dashboard-card">
                             <h3 style="margin-bottom:10px;color:#22c55e;">🏠 已回流（${fa.reSigned.length} 人）</h3>
